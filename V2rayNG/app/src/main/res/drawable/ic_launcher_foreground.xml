@@ -1,0 +1,25 @@
+чцц<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.85"
+        android:scaleY="0.85"
+        android:translateX="8"
+        android:translateY="8">
+        <!-- MakTraher Logo - Apple Blue Circle -->
+        <path
+            android:fillColor="#007AFF"
+            android:pathData="M54,0C24.2,0 0,24.2 0,54s24.2,54 54,54s54,-24.2 54,-54S83.8,0 54,0z"/>
+        <!-- M Letter -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M36,38L36,70L42,70L42,56L50,70L56,70L48,54L56,38L50,38L44,52L42,52L42,38L36,38z"/>
+        <!-- T Letter -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M60,38L60,44L66,44L66,70L72,70L72,44L78,44L78,38L60,38z"/>
+    </group>
+</vector>
