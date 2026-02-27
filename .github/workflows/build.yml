@@ -108,7 +108,7 @@ jobs:
         ./gradlew assembleRelease -Pandroid.injected.signing.store.file=${{ steps.android_keystore.outputs.filePath }} -Pandroid.injected.signing.store.password=${{ secrets.APP_KEYSTORE_PASSWORD }} -Pandroid.injected.signing.key.alias=${{ secrets.APP_KEYSTORE_ALIAS }} -Pandroid.injected.signing.key.password=${{ secrets.APP_KEY_PASSWORD }}
     
     - name: Upload Debug APK (all architectures)
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       if: github.event.inputs.build_type != 'release'
       with:
         name: MakTraher-Debug-APK
@@ -116,7 +116,7 @@ jobs:
         retention-days: 30
 
     - name: Upload Release APK (arm64-v8a)
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       if: github.event.inputs.build_type == 'release' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
       with:
         name: MakTraher-Release-APK-arm64-v8a
@@ -124,7 +124,7 @@ jobs:
         retention-days: 90
 
     - name: Upload Release APK (armeabi-v7a)
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       if: github.event.inputs.build_type == 'release' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
       with:
         name: MakTraher-Release-APK-armeabi-v7a
@@ -132,7 +132,7 @@ jobs:
         retention-days: 90
 
     - name: Upload Release APK (x86)
-      uses: actions/upload-artifact@v6
+      uses: actions/upload-artifact@v7
       if: github.event.inputs.build_type == 'release' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
       with:
         name: MakTraher-Release-APK-x86
